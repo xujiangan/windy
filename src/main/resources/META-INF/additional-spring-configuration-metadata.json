@@ -1,0 +1,13 @@
+{
+  "properties": [
+    {
+      "name": "transfer.time",
+      "type": "java.lang.String",
+      "description": "Description for transfer.time."
+    },
+    {
+      "name": "oss.filepath",
+      "type": "java.lang.String",
+      "description": "Description for oss.filepath."
+    }
+  ] }
